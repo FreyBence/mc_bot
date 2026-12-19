@@ -1,0 +1,16 @@
+bot.xml
+channel-*.txt
+public-ip.txt
+server/*
+!server/server-icon.png
+disabled/
+downloaded.ok
+cache/
+*.zip
+*.log
+*.exe
+jdk*/
+setup/
+.env
+.env.*
+!.env.example
